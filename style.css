@@ -1,0 +1,115 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#f5f5f5;
+    margin:0;
+}
+
+.container{
+    width:1100px;
+    margin:auto;
+    background:white;
+    padding:30px;
+}
+
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.left h1{
+    font-size:36px;
+    margin-bottom:8px;
+}
+
+.left p{
+    color:#555;
+}
+
+.center{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.weather-icon{
+    font-size:40px;
+}
+
+.temp{
+    font-size:64px;
+    font-weight:bold;
+}
+
+.right{
+    line-height:2;
+    text-align:left;
+}
+
+.temp-section{
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.icon{
+    font-size:40px;
+}
+
+.temp{
+    font-size:50px;
+    font-weight:bold;
+}
+
+.details{
+    line-height:1.8;
+}
+
+.tabs{
+    margin-top:20px;
+}
+
+.tabs button{
+    padding:10px 18px;
+    border-radius:20px;
+    border:1px solid #ccc;
+    background:white;
+    margin-right:10px;
+    cursor:pointer;
+}
+
+.tabs .active{
+    background:#3b82f6;
+    color:white;
+}
+
+.hourly{
+    margin-top:20px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.hour-card{
+    text-align:center;
+}
+
+.hour-card span{
+    font-size:40px;
+}
+
+.week{
+    margin-top:30px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.day{
+    text-align:center;
+}
+
+.day span{
+    font-size:26px;
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Weather</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <!-- CURRENT WEATHER -->
+      <div class="current-weather">
+        <div class="weather-main">
+          <img id="weather-icon" width="90" />
+
+          <h1 id="temperature"></h1>
+        </div>
+
+        <div class="weather-info">
+          <h2 id="city"></h2>
+
+          <p id="description"></p>
+
+          <p>Precipitation: <span id="precipitation"></span></p>
+
+          <p>Humidity: <span id="humidity"></span></p>
+
+          <p>Wind: <span id="wind"></span></p>
+
+          <p>UV Index: <span id="uv"></span></p>
+        </div>
+      </div>
+
+      <!-- TABS -->
+      <div class="tabs">
+        <button class="tab active" data-tab="temperature">Temperature</button>
+
+        <button class="tab" data-tab="precipitation">Precipitation</button>
+
+        <button class="tab" data-tab="wind">Wind</button>
+
+        <button class="tab" data-tab="air">Air Quality</button>
+
+        <button class="tab" data-tab="uv">UV Index</button>
+
+        <button class="tab" data-tab="sun">Sunset and Sunrise</button>
+      </div>
+
+      <!-- HOURLY -->
+      <div class="hourly" id="hourly-weather"></div>
+
+      <!-- WEEKLY -->
+      <div class="week" id="weekly-weather"></div>
+
+      <div id="tab-extra-data"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
